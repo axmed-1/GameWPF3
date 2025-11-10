@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GameWPF3", "GameWPF3\GameWPF3.csproj", "{0934E3E0-10CD-4D7B-9C48-3E1954BAEC4F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0934E3E0-10CD-4D7B-9C48-3E1954BAEC4F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0934E3E0-10CD-4D7B-9C48-3E1954BAEC4F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0934E3E0-10CD-4D7B-9C48-3E1954BAEC4F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0934E3E0-10CD-4D7B-9C48-3E1954BAEC4F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0B3F2384-4FF4-451E-91EF-2060DB7951BE}
+	EndGlobalSection
+EndGlobal
